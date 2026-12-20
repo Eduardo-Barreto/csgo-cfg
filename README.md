@@ -1,14 +1,14 @@
-# oferecimentos
+# csgo-cfg
 
-Minha config de CS2 no Linux (Omarchy/Hyprland), com 4:3 esticado via gamescope.
+Minha config de CS2 (o cfg se chama `oferecimentos`) no Linux (Omarchy/Hyprland), com 4:3 esticado via gamescope.
 
 O CS2 e o Hyprland leem os arquivos direto deste repo por symlink, então qualquer mudança feita no jogo ou aqui já é a mesma coisa. É só commitar.
 
 ## instalar
 
 ```
-git clone git@github.com:Eduardo-Barreto/oferecimentos.git ~/oferecimentos
-~/oferecimentos/install.sh
+git clone git@github.com:Eduardo-Barreto/csgo-cfg.git ~/csgo-cfg
+~/csgo-cfg/install.sh
 ```
 
 O `install.sh` linka o cfg na pasta do CS2, o `vibrance` em `~/.local/bin` e o ajuste do Caps Lock no `~/.config/hypr/local.lua`. Arquivo que já existia vira `.bak.<data>`. Se o CS2 estiver em outro lugar, passe `CS2_CFG=/caminho/para/csgo/cfg`.
