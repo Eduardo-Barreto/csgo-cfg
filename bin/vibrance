@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Toggle a digital-vibrance style screen shader on Hyprland: vibrance on|off
+set -euo pipefail
+shader="$(dirname "$(readlink -f "$0")")/../hypr/vibrance.glsl"
+shader="$(readlink -f "$shader")"
+case "${1:-}" in
+  on)  hyprctl eval "hl.config({ decoration = { screen_shader = '$shader' } })" ;;
+  off) hyprctl eval "hl.config({ decoration = { screen_shader = '' } })" ;;
+  *)   echo "usage: vibrance on|off" >&2; exit 1 ;;
+esac
