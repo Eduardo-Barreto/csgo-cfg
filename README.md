@@ -16,10 +16,10 @@ O `install.sh` linka o cfg na pasta do CS2, o `vibrance` em `~/.local/bin` e o a
 Opções de inicialização do CS2 na Steam:
 
 ```
-gamescope -W 2880 -H 1800 -r 120 -w 1280 -h 960 -S stretch -f --force-grab-cursor -- %command% +exec oferecimentos
+SDL_IM_MODULE=none XMODIFIERS=@im=none gamescope -W 2880 -H 1800 -r 120 -w 1280 -h 960 -S stretch -f --force-grab-cursor -- %command% +exec oferecimentos
 ```
 
-`-W`/`-H` são a resolução da tela do notebook e `-w`/`-h` a resolução 4:3 do jogo.
+`-W`/`-H` são a resolução da tela do notebook e `-w`/`-h` a resolução 4:3 do jogo. As duas variáveis do começo tiram o fcitx5 do jogo: dentro do gamescope ele prendia o teclado no chat e no console.
 
 ## comandos no console
 
