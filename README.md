@@ -1,6 +1,6 @@
 # csgo-cfg
 
-Minha config de CS2 (o cfg se chama `oferecimentos`) no Linux (Omarchy/Hyprland), com 4:3 esticado via gamescope.
+Minha config de CS2 no Linux (Omarchy/Hyprland), com 4:3 esticado via gamescope.
 
 O CS2 e o Hyprland leem os arquivos direto deste repo por symlink, então qualquer mudança feita no jogo ou aqui já é a mesma coisa. É só commitar.
 
